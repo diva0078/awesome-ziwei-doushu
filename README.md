@@ -72,3 +72,7 @@
 - **YouTube**: https://www.youtube.com/@ziweiscroll_app
 - **Threads**: https://www.threads.com/@ziweiscroll_app
 - **X (Twitter)**: https://x.com/ziweiscroll_app
+
+## 專題研習指南 (Topical Decision Guides)
+
+- **[紫微斗數怎麼看轉職跳槽？官祿宮與遷移宮四化古籍白話對照指南 (2027)](./guides/career-change-ziwei-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/career-change-ziwei-2027)）
