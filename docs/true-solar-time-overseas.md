@@ -13,3 +13,11 @@
 ## 如何實證核對自己時辰有沒有排錯？
 
 若出生在時辰交界或早晚子時（`23:00–01:00`），建議在 **《紫微玉簡》（[App Store 免費下載](https://apps.apple.com/app/id6842838465)）** 排出前後兩張命盤，直接打開免費的 **「回溯過去 12 個月」** 功能，對照去年哪幾個月發生的換工作、破財或感情轉折與實際經歷吻合，即可科學定盤。
+
+---
+
+本檔已擴充為完整雙語長文（換算公式、16 城市經度偏差表、十二時辰鐘錶邊界表、古籍原典白話對照）：
+
+- Markdown 全文：`guides/true-solar-time-ziwei-2027.md`
+- 官網版：https://ziwei.rwaradar.cn/guide/true-solar-time-ziwei-2027
+- GitHub Pages 版：https://diva0078.github.io/awesome-ziwei-doushu/true-solar-time-ziwei-2027.html

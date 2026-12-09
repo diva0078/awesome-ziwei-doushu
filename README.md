@@ -75,4 +75,6 @@
 
 ## 專題研習指南 (Topical Decision Guides)
 
-- **[紫微斗數怎麼看轉職跳槽？官祿宮與遷移宮四化古籍白話對照指南 (2027)](./guides/career-change-ziwei-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/career-change-ziwei-2027)）
+- **[True Solar Time in Zi Wei Dou Shu：台北／香港／新加坡／北美的時辰誤差與換算表（中英雙語）](./guides/true-solar-time-ziwei-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/true-solar-time-ziwei-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/true-solar-time-ziwei-2027.html)）
+  - 真太陽時換算公式（經度差 ×4 分鐘 ＋ 均時差）、16 個城市經度偏差對照表、十二時辰在各城市鐘錶時間的邊界表，以及時辰錯一格對命宮／身宮／時系星／大限的連鎖影響；附《紫微斗數全書·安命身宮訣》《定十二宮》《起大限訣》與《骨髓賦》原典白話對照。
+- **[紫微斗數怎麼看轉職跳槽？官祿宮與遷移宮四化古籍白話對照指南 (2027)](./guides/career-change-ziwei-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/career-change-ziwei-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/career-change-ziwei-2027.html)）
