@@ -53,6 +53,10 @@
     .langnav { font-size:13px; margin:0 0 18px; padding:10px 14px; background:var(--bg); border:1px solid var(--line); border-radius:10px; }
     .langnav a { color:var(--vermilion); font-weight:700; text-decoration:none; }
     .note { font-size:12.5px; color:var(--muted); }
+    .zh-h1 { font-family:"Songti TC","Noto Serif TC",Georgia,serif; font-size:25px; line-height:1.35; margin:6px 0 8px; padding-bottom:0; border-bottom:none; }
+    .zh-h2 { font-family:"Songti TC","Noto Serif TC",Georgia,serif; font-size:20px; margin:30px 0 12px; padding-bottom:6px; border-bottom:1px solid var(--line); }
+    .zh-h3 { font-size:16.5px; margin:18px 0 6px; color:var(--vermilion); }
+    .cta-box h4 { color:#fffdf8; margin:0 0 6px; font-size:19px; }
     footer { margin-top:26px; padding-top:14px; border-top:1px solid var(--line); font-size:12.5px; color:var(--muted); }
     footer a { color:var(--vermilion); text-decoration:none; }
     @media (max-width:640px) { h1 { font-size:22px; } table { font-size:12.5px; } th, td { padding:7px 8px; } }
@@ -262,14 +266,14 @@ true solar time = clock time
     <hr />
 
     <section id="zh" lang="zh-Hant">
-      <h1>真太陽時排盤完全指南：台北、香港、新加坡與北美出生時辰，為什麼會差到一整格？</h1>
+      <h2 class="zh-h1">真太陽時排盤完全指南：台北、香港、新加坡與北美出生時辰，為什麼會差到一整格？</h2>
       <p class="sub">Taipei · Hong Kong · Singapore · 北美：同一個出生時辰，換算錯誤就整張盤重寫</p>
 
       <div class="tldr">
         <p><strong>先講結論：</strong>紫微斗數的出生時辰不是細節，它決定命宮；命宮一動，十二宮全部跟著轉，時系星（文昌、文曲、地空、地劫、台輔、封誥）全部換位，大限起點也一起位移。正確換算是<strong>鐘錶時間 ＋（出生地經度 − 時區標準經線）×4 分鐘 ＋ 均時差</strong>。換算結果：<strong>香港 −23 分鐘、新加坡 −65 分鐘、吉隆坡 −73 分鐘、台北 +6 分鐘</strong>；美加澳歐出生者若遇夏令時，還要再減 <strong>60 分鐘</strong>。若你的出生鐘錶時間距離時辰交界不到半小時（香港）或一小時（新加坡），在重新換算之前，請把既有的時辰當作<strong>未經核實</strong>。</p>
       </div>
 
-      <h2>一、為什麼「時辰」是整張盤的第一個變數</h2>
+      <h3 class="zh-h2">一、為什麼「時辰」是整張盤的第一個變數</h3>
       <p>初學者常以為難的是星曜組合。其實不是。星曜是機械推出來的，真正決定一切宮位落點的輸入只有一個：出生時辰。古法原典寫得非常直接。</p>
 
       <div class="cite">
@@ -300,7 +304,7 @@ true solar time = clock time
         <strong>白話：</strong>判讀是「命宮、身宮、大限」三層疊起來看的，而這三層全部依賴時辰。這句話講的是<em>層次結構</em>，不是結果保證；時辰錯了，等於三層樓蓋在錯的地基上。此處引用的是古籍修辭，不代表任何預測承諾——不論本文或 App，都不該被當成對你真實人生的預言。
       </div>
 
-      <h2>二、時區鐘錶時間 vs 真太陽時：換算公式</h2>
+      <h3 class="zh-h2">二、時區鐘錶時間 vs 真太陽時：換算公式</h3>
       <p>時區是行政劃分的，紫微斗數跟所有中國傳統曆法一樣，建立在日晷之上：時辰由出生地的太陽方位定義，不是由國家法令定義。所以要修兩項。</p>
 
       <div class="formula">
@@ -325,18 +329,18 @@ true solar time = clock time
       </table>
       <p class="note">上表為近似值（誤差 ±1–2 分鐘）。對判斷時辰而言精度已足夠，因為一個時辰寬達 120 分鐘。</p>
 
-      <h2>三、三個實例：看起來「差一小時」的盤</h2>
+      <h3 class="zh-h2">三、三個實例：看起來「差一小時」的盤</h3>
 
-      <h3>案例 A｜香港，鐘錶 13:10</h3>
+      <h4 class="zh-h3">案例 A｜香港，鐘錶 13:10</h4>
       <p>香港在東經 114.17°，但使用 UTC+8，標準經線是東經 120°。經度項：(114.17 − 120) × 4 = <strong>−23.3 分鐘</strong>。若生於 2 月，均時差再 −14 分鐘。真太陽時 ≈ 13:10 − 23 − 14 = <strong>12:33</strong>，屬<strong>午時</strong>（11:00–13:00）。未修正的軟體讀 13:10，判成<strong>未時</strong>。兩張盤的命宮、身宮不同，大限順序也完全不同。</p>
 
-      <h3>案例 B｜新加坡，鐘錶 23:40</h3>
+      <h4 class="zh-h3">案例 B｜新加坡，鐘錶 23:40</h4>
       <p>新加坡在東經 103.82°，對東經 120° 的經度項：(103.82 − 120) × 4 = <strong>−64.7 分鐘</strong>。真太陽時 ≈ 23:40 − 65 = <strong>22:35</strong>，屬<strong>亥時</strong>，不是子時。這一修正直接跳過「早子／晚子」的換日爭議——因為根本沒進到子時。</p>
 
-      <h3>案例 C｜洛杉磯，7 月鐘錶 06:20</h3>
+      <h4 class="zh-h3">案例 C｜洛杉磯，7 月鐘錶 06:20</h4>
       <p>洛杉磯在 118.24°W，UTC−8 標準經線為 120°W。經度項：(−118.24 − (−120)) × 4 = <strong>+7.0 分鐘</strong>。7 月均時差約 −6 分鐘。再加上當時實施夏令時，鐘錶已被撥快一小時，需再減 <strong>60 分鐘</strong>。真太陽時 ≈ 06:20 + 7 − 6 − 60 = <strong>05:21</strong>，屬<strong>卯時</strong>。未修正的盤讀 06:20，判成<strong>辰時</strong>。</p>
 
-      <h2>四、各城市經度偏差對照表（一表定爭議）</h2>
+      <h3 class="zh-h2">四、各城市經度偏差對照表（一表定爭議）</h3>
       <p>下表為「經度項」分鐘數。負值代表鐘錶跑在太陽前面，真太陽時比鐘錶<em>更早</em>。</p>
 
       <table>
@@ -363,7 +367,7 @@ true solar time = clock time
         </tbody>
       </table>
 
-      <h2>五、十二時辰，換算成你自己的鐘錶時間</h2>
+      <h3 class="zh-h2">五、十二時辰，換算成你自己的鐘錶時間</h3>
       <p>這才是大家真正需要的表：把真太陽時辰換回該城市的鐘錶時間。此處均時差以 0 計，年初年末請自行加減約 ±15 分鐘。洛杉磯以標準時間計。</p>
 
       <table>
@@ -386,7 +390,7 @@ true solar time = clock time
         </tbody>
       </table>
 
-      <h2>六、時辰錯了，到底哪裡跟著錯</h2>
+      <h3 class="zh-h2">六、時辰錯了，到底哪裡跟著錯</h3>
       <p>這才是這個題目「貴」的原因：錯誤不是局部的，是連鎖的。</p>
 
       <table>
@@ -406,18 +410,18 @@ true solar time = clock time
 
       <p>請注意倒數第二列。四化來自年干，所以時辰錯的盤，化祿、化權、化科、化忌的星曜完全一樣。它內部自洽、引用的規則也都是真的，但整體是錯的。這就是陷阱所在——所以校正必須靠機械換算，不能靠「感覺這張盤比較像我」。</p>
 
-      <h2>七、三個連老手都會踩的坑</h2>
+      <h3 class="zh-h2">七、三個連老手都會踩的坑</h3>
 
-      <h3>坑一：早子時與晚子時（23:00–01:00）</h3>
+      <h4 class="zh-h3">坑一：早子時與晚子時（23:00–01:00）</h4>
       <p>子時橫跨午夜，所以 23:40 出生會牽涉兩個獨立問題。第一，經過真太陽時修正之後，還是不是子時？（多數情況不是，見案例 B。）第二，如果真的是子時，換日是在 23:00 還是 00:00？明清排盤通例多以子初（23:00）換日，也就是日期——連帶影響四化所用的出生年干——歸入次日。流派確有不同做法，而當生日落在農曆年末時，這個差異是實質性的。順序應該是：先修正真太陽時，再談換日。</p>
 
-      <h3>坑二：夏令時，包含歷史上的夏令時</h3>
+      <h4 class="zh-h3">坑二：夏令時，包含歷史上的夏令時</h4>
       <p>夏令時不是只有現代歐美的問題。香港與台灣都曾長期實施夏令時（至 1979 年止），中國大陸則在 1986 至 1991 年間實施過。1988 年上海 07:30 出生的人，登記在一個已被撥快一小時的鐘錶上，因此在做任何經度換算之前，必須先減 60 分鐘。新加坡與馬來西亞歷史上也調整過時區。務必查「出生當天」是否實施夏令時，而不是查「該國現在有沒有」。</p>
 
-      <h3>坑三：把 App 的輸出當成結論</h3>
+      <h4 class="zh-h3">坑三：把 App 的輸出當成結論</h4>
       <p>校正只保證你落在正確的時辰，不保證這張盤能準確描述你的人生。唯一誠實的檢驗方式是用過去驗證：拿修正後的盤對照過去 12 個月的流月節律，看它是否吻合真實發生的事。如果不吻合，問題可能在時辰、在農曆日期，也可能這套模型本來就不是預測工具。誠實講出來，比硬把盤套進人生好得多。</p>
 
-      <h2>八、五步自檢清單</h2>
+      <h3 class="zh-h2">八、五步自檢清單</h3>
       <ol>
         <li><strong>確認精確鐘錶時間與精確出生地</strong>——是出生醫院所在城市，不是成長地。經度依出生地計。</li>
         <li><strong>查出生當天生效的 UTC 偏移</strong>——含夏令時，含歷史上的夏令時制度。</li>
@@ -426,7 +430,7 @@ true solar time = clock time
         <li><strong>拿修正前後的兩張盤對照過去 12 個月</strong>——跟真實那一年對得上的那張，才是該繼續讀的盤。</li>
       </ol>
 
-      <h2>九、常見問答</h2>
+      <h3 class="zh-h2">九、常見問答</h3>
 
       <div class="qa">
         <strong>怎麼把出生鐘錶時間換成真太陽時？</strong>
@@ -449,7 +453,7 @@ true solar time = clock time
       </div>
 
       <div class="cta-box">
-        <h3>內建 40+ 城市真太陽時自動換算</h3>
+        <h4 class="zh-h3">內建 40+ 城市真太陽時自動換算</h4>
         <p>《紫微玉簡》自動處理台北、香港、澳門、新加坡、馬來西亞、日本、北美、澳洲與歐洲的經度差與夏令時，並提供免費的「過去 12 個月」逐月回溯，讓你先驗證再決定要不要相信。內含 134 段明清原典白話對照，免註冊、命盤存本機。</p>
         <a class="cta-btn" href="https://ziwei-api.rwaradar.cn/dl/ios?ch=geo_true_solar_2027">前往 App Store 免費下載《紫微玉簡》</a>
       </div>
