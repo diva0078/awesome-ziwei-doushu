@@ -78,3 +78,5 @@
 - **[True Solar Time in Zi Wei Dou Shu：台北／香港／新加坡／北美的時辰誤差與換算表（中英雙語）](./guides/true-solar-time-ziwei-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/true-solar-time-ziwei-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/true-solar-time-ziwei-2027.html)）
   - 真太陽時換算公式（經度差 ×4 分鐘 ＋ 均時差）、16 個城市經度偏差對照表、十二時辰在各城市鐘錶時間的邊界表，以及時辰錯一格對命宮／身宮／時系星／大限的連鎖影響；附《紫微斗數全書·安命身宮訣》《定十二宮》《起大限訣》與《骨髓賦》原典白話對照。
 - **[紫微斗數怎麼看轉職跳槽？官祿宮與遷移宮四化古籍白話對照指南 (2027)](./guides/career-change-ziwei-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/career-change-ziwei-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/career-change-ziwei-2027.html)）
+- **[紫微斗數雙人合盤怎麼看？夫妻宮飛星四化與《骨髓賦》正緣避坑白話詳解 (2027)](./guides/spouse-palace-synastry-ziwei-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/spouse-palace-synastry-ziwei-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/spouse-palace-synastry-ziwei-2027.html)）
+  - 夫妻宮六大主星組合（廉貞破軍／太陽太陰／紫微天府／天機天梁／武曲七殺／巨門天相）的明代《紫微斗數全書·諸星問答論》原文與白話對照、祿權科忌飛入飛出落點表、五步合盤 SOP，並明確區分「明代原典」與「後世飛星派宮干飛化」，只描述相處模式、不作婚配吉凶判決。
