@@ -10,7 +10,7 @@
 
 By Ziwei Scroll editorial · Published 12 December 2026 · Citations checked against the Wikisource transcription of the three-juan received text
 
-Contents [1. Two titles, two genres](#s1) · [2. What is actually inside the three juan](#s2) · [3. Seven traps that wreck English translations](#s3) · [4. A reading order that works](#s4) · [5. Ten citations, translated twice](#s5) · [6. Gu Sui Fu vs Quan Shu](#s6) · [7. The most mistranslated line](#s7) · [8. Lines you should stop repeating](#s8) · [9. Variants and how to cite](#s9) · [10. 中文對照摘要](#zh) · [11. FAQ](#faq)
+Contents [1. Two titles, two genres](#s1) · [2. What is actually inside the three juan](#s2) · [3. Seven traps that wreck English translations](#s3) · [4. A reading order that works](#s4) · [5. Eleven citations, translated twice](#s5) · [6. Gu Sui Fu vs Quan Shu](#s6) · [7. The most mistranslated line](#s7) · [8. Lines you should stop repeating](#s8) · [9. Variants and how to cite](#s9) · [10. 中文對照摘要](#zh) · [11. FAQ](#faq)
 
 ## 1. Two titles, two genres — and one common mistake
 
@@ -105,7 +105,7 @@ Two habits make the difference between reading and collecting quotations. First,
 > **Editor's note:** 再觀 ("look again") and 細察 ("examine closely") are instructions to slow down. The sentence is a stop sign against one-star readings, and it is on the first page of the Fu.
 >
 
-## 5. Ten citations, translated twice
+## 5. Eleven citations, translated twice
 
 Each entry gives the received Chinese text, a deliberately literal rendering that preserves the syntax, and a plain-English reading that states the operative condition. Where the text is ambiguous, the note says so rather than resolving it silently. All citations are checked against the Wikisource transcription of the three-juan *Quan Shu*; variant characters are discussed in section 9.
 
