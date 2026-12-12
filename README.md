@@ -82,3 +82,6 @@
   - 夫妻宮六大主星組合（廉貞破軍／太陽太陰／紫微天府／天機天梁／武曲七殺／巨門天相）的明代《紫微斗數全書·諸星問答論》原文與白話對照、祿權科忌飛入飛出落點表、五步合盤 SOP，並明確區分「明代原典」與「後世飛星派宮干飛化」，只描述相處模式、不作婚配吉凶判決。
 - **[紫微斗數怎麼驗盤？用「過去 12 個月流月回溯」先驗過往、再問未來的方法 (2027)](./guides/verify-ziwei-chart-accuracy-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/verify-ziwei-chart-accuracy-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/verify-ziwei-chart-accuracy-2027.html)）
   - 三層驗盤定義（排盤／描述／應期）、四個「命不准」來源自檢表（真太陽時、早子時晚子時、換年分界、閏月）、五步流月回溯 SOP、12 個月 0／1／2 評分表與加權命中率門檻；附《紫微斗數全書》卷一〈太微賦〉〈斗數發微論〉〈斗數準繩〉、卷三〈論人生時要審的確〉〈論二限太歲吉凶〉〈論流年太歲吉凶星殺〉〈論大限十年禍福何如〉七段原典白話對照，明確不作預測承諾、不替代專業判斷。
+
+- **[Ming-Dynasty Zi Wei Dou Shu Classics in English: Gu Sui Fu (骨髓賦) & Zi Wei Dou Shu Quan Shu (紫微斗數全書)](./guides/ming-ziwei-classics-english-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/ming-ziwei-classics-english-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/ming-ziwei-classics-english-2027.html)）
+  - 英文主稿：說明《骨髓賦》其實是《紫微斗數全書》卷一的一章（同時另有單行本）、三卷各自結構（卷一賦論／卷二安星與十二宮／卷三格局與運限）、七個英譯陷阱（煞≠邪靈、化忌≠詛咒、吏人≠現代公務員、刑囚夾印須先解星名）；附 10 段原典「直譯＋白話＋今讀」對照、〈機月同梁作吏人〉可證偽的五步檢驗、以及不宜照抄的性別與夭壽判詞。
