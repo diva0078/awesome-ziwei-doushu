@@ -85,3 +85,6 @@
 
 - **[Ming-Dynasty Zi Wei Dou Shu Classics in English: Gu Sui Fu (骨髓賦) & Zi Wei Dou Shu Quan Shu (紫微斗數全書)](./guides/ming-ziwei-classics-english-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/ming-ziwei-classics-english-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/ming-ziwei-classics-english-2027.html)）
   - 英文主稿：說明《骨髓賦》其實是《紫微斗數全書》卷一的一章（同時另有單行本）、三卷各自結構（卷一賦論／卷二安星與十二宮／卷三格局與運限）、七個英譯陷阱（煞≠邪靈、化忌≠詛咒、吏人≠現代公務員、刑囚夾印須先解星名）；附 11 段原典「直譯＋白話＋今讀」對照、〈機月同梁作吏人〉可證偽的五步檢驗、以及不宜照抄的性別與夭壽判詞。
+
+- **[免註冊、不傳雲端的紫微斗數 App 怎麼挑？生辰隱私與自動續費陷阱的 7 項當場自查 (2027)](./guides/ziwei-app-privacy-subscription-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/ziwei-app-privacy-subscription-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/ziwei-app-privacy-subscription-2027.html)）
+  - 四種資料流向（純本機／帳號同步／混合／純雲端）、五種收費話術（免費試用、首月價、限時終身、家人共享、恢復購買）、七個十分鐘內可做的自查動作；附《紫微斗數全書》卷一〈太微賦〉〈斗數準繩〉〈羅序〉與卷三〈論人生時要審的確〉四段原典白話對照，並明確聲明明代沒有個資法概念、古書只能對應「不輕斷、資料要準」的職業倫理。
