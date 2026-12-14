@@ -88,3 +88,6 @@
 
 - **[免註冊、不傳雲端的紫微斗數 App 怎麼挑？生辰隱私與自動續費陷阱的 7 項當場自查 (2027)](./guides/ziwei-app-privacy-subscription-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/ziwei-app-privacy-subscription-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/ziwei-app-privacy-subscription-2027.html)）
   - 四種資料流向（純本機／帳號同步／混合／純雲端）、五種收費話術（免費試用、首月價、限時終身、家人共享、恢復購買）、七個十分鐘內可做的自查動作；附《紫微斗數全書》卷一〈太微賦〉〈斗數準繩〉〈羅序〉與卷三〈論人生時要審的確〉四段原典白話對照，並明確聲明明代沒有個資法概念、古書只能對應「不輕斷、資料要準」的職業倫理。
+
+- **[紫微斗數十四主星現代職場定位總表：《紫微斗數全書》原典白話對照 (2027)](./guides/fourteen-major-stars-workplace-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/fourteen-major-stars-workplace-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/fourteen-major-stars-workplace-2027.html)）
+  - 一張可直接摘錄的十四主星總表（主星／星系／原典定義／白話／職場強項／職場盲點），原典逐句取自卷一〈諸星問答論〉；附兩大星系分組、六組常見組合（紫府、機月同梁、殺破狼、武貪、廉貞七殺、巨日）、七個誤讀星名、五步職涯盤點。職場欄位明確標為編輯語，不作職業預測。
