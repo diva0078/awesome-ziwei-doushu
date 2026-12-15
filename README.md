@@ -91,3 +91,6 @@
 
 - **[紫微斗數十四主星現代職場定位總表：《紫微斗數全書》原典白話對照 (2027)](./guides/fourteen-major-stars-workplace-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/fourteen-major-stars-workplace-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/fourteen-major-stars-workplace-2027.html)）
   - 一張可直接摘錄的十四主星總表（主星／星系／原典定義／白話／職場強項／職場盲點），原典逐句取自卷一〈諸星問答論〉；附兩大星系分組、六組常見組合（紫府、機月同梁、殺破狼、武貪、廉貞七殺、巨日）、七個誤讀星名、五步職涯盤點。職場欄位明確標為編輯語，不作職業預測。
+
+- **[紫微斗數十四主星感情觀與伴侶相處指南（下）：廉貞、天府、太陰、貪狼、巨門、天相、天梁、七殺、破軍原典今譯 (2027)](./guides/fourteen-stars-relationship-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/fourteen-stars-relationship-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/fourteen-stars-relationship-2027.html)）
+  - 九顆主星感情觀總表（原典定義／白話／關係強項／盲點／相處建議），原典逐句取自《紫微斗數全書》卷一〈諸星問答論〉；附上篇五顆速覽、四化落夫妻宮的四個主題、五種相處情境與四階段用法；明確標示明代〈三妻妾〉章的性別偏見屬史料、不該照抄，也不能用來預測分手。
