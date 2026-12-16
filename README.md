@@ -94,3 +94,6 @@
 
 - **[紫微斗數十四主星感情觀與伴侶相處指南（下）：廉貞、天府、太陰、貪狼、巨門、天相、天梁、七殺、破軍原典今譯 (2027)](./guides/fourteen-stars-relationship-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/fourteen-stars-relationship-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/fourteen-stars-relationship-2027.html)）
   - 九顆主星感情觀總表（原典定義／白話／關係強項／盲點／相處建議），原典逐句取自《紫微斗數全書》卷一〈諸星問答論〉；附上篇五顆速覽、四化落夫妻宮的四個主題、五種相處情境與四階段用法；明確標示明代〈三妻妾〉章的性別偏見屬史料、不該照抄，也不能用來預測分手。
+
+- **[早子時與晚子時（23:00–00:00 出生）紫微斗數怎麼排盤？明清古籍安星流派差異實測 (2027)](./guides/zi-hour-chart-boundary-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/zi-hour-chart-boundary-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/zi-hour-chart-boundary-2027.html)）
+  - 把時辰／日子／月份拆開；同一生辰實測晚子時兩派：換日不動命宮、身宮、五行局與大限，卻換掉紫微位置與全部十四主星（70 顆中 18 顆變動）；月末換日連命宮都會變；附閏月四種口徑實測與卷二〈安身命例〉、卷三〈論人生時要審的確〉原典白話。
