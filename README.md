@@ -97,3 +97,6 @@
 
 - **[早子時與晚子時（23:00–00:00 出生）紫微斗數怎麼排盤？明清古籍安星流派差異實測 (2027)](./guides/zi-hour-chart-boundary-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/zi-hour-chart-boundary-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/zi-hour-chart-boundary-2027.html)）
   - 把時辰／日子／月份拆開；同一生辰實測晚子時兩派：換日不動命宮、身宮、五行局與大限，卻換掉紫微位置與全部十四主星（70 顆中 18 顆變動）；月末換日連命宮都會變；附閏月四種口徑實測與卷二〈安身命例〉、卷三〈論人生時要審的確〉原典白話。
+
+- **[Zi Wei Dou Shu vs BaZi (Four Pillars) vs Western Astrology: Structural Comparison for Modern Decision-Making (2027)](./guides/ziwei-bazi-western-astrology-comparison-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/ziwei-bazi-western-astrology-comparison-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/ziwei-bazi-western-astrology-comparison-2027.html)）
+  - 三體系結構對照（非排名）：輸入、時間切法（農曆月／節氣／分鐘）、中間結構、規則層、決策用途；六個假朋友詞彙、同一生辰的三個入口、五步決策協議；原典引《紫微斗數全書》〈太微賦〉〈斗數準繩〉與明《三命通會》卷一〈論五行生克〉；附中文對照摘要。
