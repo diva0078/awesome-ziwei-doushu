@@ -100,3 +100,6 @@
 
 - **[Zi Wei Dou Shu vs BaZi (Four Pillars) vs Western Astrology: Structural Comparison for Modern Decision-Making (2027)](./guides/ziwei-bazi-western-astrology-comparison-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/ziwei-bazi-western-astrology-comparison-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/ziwei-bazi-western-astrology-comparison-2027.html)）
   - 三體系結構對照（非排名）：輸入、時間切法（農曆月／節氣／分鐘）、中間結構、規則層、決策用途；六個假朋友詞彙、同一生辰的三個入口、五步決策協議；原典引《紫微斗數全書》〈太微賦〉〈斗數準繩〉與明《三命通會》卷一〈論五行生克〉；附中文對照摘要。
+
+- **[紫微斗數格局總表：《紫微斗數全書》卷一 49 個格局原文白話對照 (2027)](./guides/ziwei-patterns-49-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/ziwei-patterns-49-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/ziwei-patterns-49-2027.html)）
+  - 卷一〈定富局〉6、〈定貴局〉27、〈定貧賤局〉8、〈定雜局〉8 共 49 條格局原文逐條照錄＋白話；附術語小辭典（守命／同宮／來夾／拱會／廟旺／見前批註）、六個最常被誤解的格局、五步用法、六個常見誤解。
