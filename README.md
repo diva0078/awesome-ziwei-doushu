@@ -106,3 +106,6 @@
 
 - **[紫微斗數「空宮借星」怎麼看？對宮借星的規則、限制與五個常見誤判 (2027)](./guides/empty-palace-borrow-star-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/empty-palace-borrow-star-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/empty-palace-borrow-star-2027.html)）
   - 空宮＝沒有十四主星不是沒有星；《全書》三卷沒有「空宮」「借星」字眼，只有卷二〈子女〉「如本宮無星曜專看對宮」。五段原典白話、借對宮六條通例、4,380 張盤實測（平均 1.97 個空宮、16.3% 命宮空宮）、六個常用宮位讀法、五個常見誤判。
+
+- **[紫微斗數大限、流年、流月怎麼看？三層時間的順序、條件與五個常見誤判 (2027)](./guides/da-xian-liu-nian-liu-yue-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/da-xian-liu-nian-liu-yue-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/da-xian-liu-nian-liu-yue-2027.html)）
+  - 三層時間的起法與順序：〈安大限訣〉順逆與起歲＝五行局數、流年＝流年地支宮＋流年四化（2026 丙午 → 午宮、丙同機昌廉貞位）、〈安斗君訣〉流月；五段原典白話、1990-07-15 23:30 男→2026 實例、四個順序規則、五個常見誤判、五步操作。
