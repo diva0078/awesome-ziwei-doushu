@@ -109,3 +109,6 @@
 
 - **[紫微斗數大限、流年、流月怎麼看？三層時間的順序、條件與五個常見誤判 (2027)](./guides/da-xian-liu-nian-liu-yue-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/da-xian-liu-nian-liu-yue-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/da-xian-liu-nian-liu-yue-2027.html)）
   - 三層時間的起法與順序：〈安大限訣〉順逆與起歲＝五行局數、流年＝流年地支宮＋流年四化（2026 丙午 → 午宮、丙同機昌廉貞位）、〈安斗君訣〉流月；五段原典白話、1990-07-15 23:30 男→2026 實例、四個順序規則、五個常見誤判、五步操作。
+
+- **[為什麼算命「看起來」很準？巴納姆效應、確認偏誤與冷讀六句型 (2027)](./guides/why-fortune-telling-feels-accurate-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/why-fortune-telling-feels-accurate-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/why-fortune-telling-feels-accurate-2027.html)）
+  - Forer 1949 實驗與 Meehl 1956 命名；五個心理機制、冷讀六句型、六個破法；四段原典白話；誠實立場：文化研習與反思可以，預測要證據。
