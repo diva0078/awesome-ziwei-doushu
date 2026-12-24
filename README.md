@@ -115,3 +115,6 @@
 
 - **[紫微斗數排盤錯誤自查表：真太陽時、閏月、換年、晚子時四類錯，一次查完 (2027)](./guides/ziwei-chart-error-checklist-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/ziwei-chart-error-checklist-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/ziwei-chart-error-checklist-2027.html)）
   - 六類錯一覽、七城市真太陽時實測（同一個 23:30 台北子時／新加坡亥時）、時區與 1986–1991 中國夏令時、晚子時、閏月四口徑、1990 正月初一～立春 8 天窗口、一頁 10 項自查表、症狀→先查對照、原典三句。
+
+- **[紫微斗數十二宮逐宮總表：命宮到父母宮，《紫微斗數全書》原典白話對照 (2027)](./guides/ziwei-twelve-palaces-classical-guide-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/ziwei-twelve-palaces-classical-guide-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/ziwei-twelve-palaces-classical-guide-2027.html)）
+  - 依維基文庫《紫微斗數全書》卷二〈安身命例〉〈安十二宮例〉與十二宮專章逐宮整理（一命宮至十二父母）：現代職掌、標準英譯、古今稱謂對照（妻妾→夫妻、奴僕→交友）、身宮六落點、六組對宮直線、三方四正聯動，以及初學者常把單宮當鐵口直斷的五個誤區。
