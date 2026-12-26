@@ -118,3 +118,6 @@
 
 - **[紫微斗數十二宮逐宮總表：命宮到父母宮，《紫微斗數全書》原典白話對照 (2027)](./guides/ziwei-twelve-palaces-classical-guide-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/ziwei-twelve-palaces-classical-guide-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/ziwei-twelve-palaces-classical-guide-2027.html)）
   - 依維基文庫《紫微斗數全書》卷二〈安身命例〉〈安十二宮例〉與十二宮專章逐宮整理（一命宮至十二父母）：現代職掌、標準英譯、古今稱謂對照（妻妾→夫妻、奴僕→交友）、身宮六落點、六組對宮直線、三方四正聯動，以及初學者常把單宮當鐵口直斷的五個誤區。
+
+- **[不知道準確出生時辰怎麼排紫微斗數？定盤三步自查法與古籍口訣 (2027)](./guides/ziwei-uncertain-birth-hour-rectification-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/ziwei-uncertain-birth-hour-rectification-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/ziwei-uncertain-birth-hour-rectification-2027.html)）
+  - 針對只知道大概早上／中午／晚上的讀盤痛點，逐字核對《紫微斗數全書》卷三〈論人生時要審的確〉〈定小兒生時訣〉〈論二限太歲吉凶〉、卷二〈安身命例〉與卷一〈斗數骨髓賦〉，附 iztro 2.6.5 相鄰兩時辰實測、五種原始紀錄補查管道、定盤三步自查法與五個不宜硬定盤的邊界條件。
