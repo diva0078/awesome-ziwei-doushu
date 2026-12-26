@@ -121,3 +121,6 @@
 
 - **[不知道準確出生時辰怎麼排紫微斗數？定盤三步自查法與古籍口訣 (2027)](./guides/ziwei-uncertain-birth-hour-rectification-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/ziwei-uncertain-birth-hour-rectification-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/ziwei-uncertain-birth-hour-rectification-2027.html)）
   - 針對只知道大概早上／中午／晚上的讀盤痛點，逐字核對《紫微斗數全書》卷三〈論人生時要審的確〉〈定小兒生時訣〉〈論二限太歲吉凶〉、卷二〈安身命例〉與卷一〈斗數骨髓賦〉，附 iztro 2.6.5 相鄰兩時辰實測、五種原始紀錄補查管道、定盤三步自查法與五個不宜硬定盤的邊界條件。
+
+- **[Four Transformations (Si Hua) in Zi Wei Dou Shu: Hua Lu, Quan, Ke & Hua Ji Explained from Ming Texts (2027)](./guides/ziwei-four-transformations-si-hua-guide-2027.md)**（[官網排版](https://ziwei.rwaradar.cn/guide/ziwei-four-transformations-si-hua-guide-2027) ｜ [GitHub Pages 版](https://diva0078.github.io/awesome-ziwei-doushu/ziwei-four-transformations-si-hua-guide-2027.html)）
+  - 英文主稿附繁中摘要的四化原典指南，直面高頻問題「Is Hua Ji (化忌) always bad?」。逐字核對維基文庫《紫微斗數全書》卷一〈諸星問答論〉〈太微賦〉〈增補太微賦〉〈斗數骨髓賦〉〈斗數準繩〉、卷二〈安祿權科忌四星變化訣〉全部十天干原歌訣及卷三〈論諸星同垣各司所宜分別富貴貧賤夭壽〉，附 `iztro 2.6.5` 十干雙基準對照（明指壬干刻本「壬梁紫府武宿是」vs 現代引擎左輔差異）、1990-07-15 男三層四化疊加實例與過去 12 個月回溯檢核。
